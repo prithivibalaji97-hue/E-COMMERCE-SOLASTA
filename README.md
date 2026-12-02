@@ -10,6 +10,7 @@
 [![Security](https://img.shields.io/badge/Auth-HMAC--SHA256%20JWT-D3401B?style=for-the-badge)](#security--authentication)
 [![Frontend](https://img.shields.io/badge/Frontend-Tailwind%20CSS%20%2B%20SheetJS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](public/index.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prithivi%20Balaji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prithivibalaji)
 
 [Quick Start](#-quick-start-under-60-seconds) • [UI Showcase](#-ui--feature-showcase) • [Architecture](#-architecture) • [REST API Reference](#-rest-api-reference) • [Project Report](Project_Report/Complete_Project_Report.pdf)
 
@@ -208,6 +209,14 @@ E-COMMERCE-SOLASTA/
 ├── .env.example               # Environment configuration template
 └── LICENSE                    # MIT License
 ```
+
+---
+
+## Author & Connect
+
+**Prithivi Balaji** — Java & Full-Stack Developer  
+- LinkedIn: [linkedin.com/in/prithivibalaji](https://www.linkedin.com/in/prithivibalaji)
+- GitHub: [github.com/prithivibalaji97-hue](https://github.com/prithivibalaji97-hue)
 
 ---
 
