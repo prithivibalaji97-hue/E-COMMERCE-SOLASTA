@@ -1,0 +1,30 @@
+# Portable JDK & Compiled Java Binaries
+jdk-21.0.6+7/
+*.class
+*.jar
+*.war
+
+# Node / SQLite Legacy Runtime Artifacts
+node_modules/
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Runtime User/Order/Session Data (auto-generated on startup)
+users.json
+orders.json
+messages.json
+subscribers.json
+settings.json
+reviews.json
+
+# Environment & Secrets
+.env
+.env.local
+
+# Logs & OS Metadata
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
